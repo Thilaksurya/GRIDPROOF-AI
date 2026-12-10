@@ -1,0 +1,4 @@
+building_id,site_id,building_id_kaggle,site_id_kaggle,primaryspaceusage,sub_primaryspaceusage,sqm,sqft,lat,lng,timezone,electricity,hotwater,chilledwater,steam,water,irrigation,solar,gas,industry,subindustry,heatingtype,yearbuilt,date_opened,numberoffloors,occupants,energystarscore,eui,site_eui,source_eui,leed_level,rating
+Fox_office_Alice,Fox,246.0,2.0,Office,Office,18806.8,202435.0,33.42442530000004,-111.92814039999979,US/Mountain,Yes,Yes,Yes,,,,,,Education,College/University,,1967.0,,,,,,,,,
+Fox_retail_Manie,Fox,170.0,2.0,Retail,Retail,4201.4,45224.0,33.42442530000004,-111.92814039999979,US/Mountain,Yes,Yes,Yes,,,,,,Education,College/University,,1982.0,,,,,,,,,
+Fox_food_Francesco,Fox,179.0,2.0,Food sales and service,Restaurant,2310.2,24867.0,33.42442530000004,-111.92814039999979,US/Mountain,Yes,Yes,Yes,,,,,,Education,College/University,,2012.0,,,,,,,,,

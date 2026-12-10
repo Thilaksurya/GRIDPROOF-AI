@@ -1,0 +1,85 @@
+{
+  "dataset": "Building Data Genome Project 2 (BDG2)",
+  "site_id": "Fox",
+  "timezone": "US/Mountain",
+  "timestamp_note": "All timestamps are preserved in local building site time (US/Mountain) as naive hourly timestamps.",
+  "raw_sources": {
+    "electricity_csv": "D:\\GRIDPROOF-AI\\data\\raw\\electricity.csv",
+    "metadata_csv": "D:\\GRIDPROOF-AI\\data\\raw\\metadata.csv"
+  },
+  "outputs": {
+    "selected_buildings_hourly_csv": "D:\\GRIDPROOF-AI\\data\\processed\\selected_buildings_hourly.csv",
+    "selected_buildings_metadata_csv": "D:\\GRIDPROOF-AI\\data\\processed\\selected_buildings_metadata.csv"
+  },
+  "cleaning_policy": {
+    "max_impute_gap_hours": 3,
+    "imputation_method": "linear_inside_only",
+    "long_gap_policy": "never_fill_leave_nan",
+    "zero_reading_policy": "preserve_zeros_never_modify",
+    "suspicious_zero_run_threshold_hours": 3
+  },
+  "total_raw_rows": 17544,
+  "total_processed_rows": 52632,
+  "buildings": {
+    "Fox_office_Alice": {
+      "site_id": "Fox",
+      "primaryspaceusage": "Office",
+      "sub_primaryspaceusage": "Office",
+      "sqm": 18806.8,
+      "timezone": "US/Mountain",
+      "total_hours": 17544,
+      "nan_hours_before": 2,
+      "nan_hours_after": 0,
+      "imputed_values_count": 2,
+      "longest_unfilled_gap_hours": 0,
+      "zero_hours_count": 2,
+      "suspicious_zero_run_hours": 0,
+      "valid_for_dr_hours": 17544,
+      "first_timestamp": "2016-01-01 00:00:00",
+      "last_timestamp": "2017-12-31 23:00:00",
+      "clean_mean_kwh": 360.6822,
+      "clean_min_kwh": 0.0,
+      "clean_max_kwh": 473.66
+    },
+    "Fox_retail_Manie": {
+      "site_id": "Fox",
+      "primaryspaceusage": "Retail",
+      "sub_primaryspaceusage": "Retail",
+      "sqm": 4201.4,
+      "timezone": "US/Mountain",
+      "total_hours": 17544,
+      "nan_hours_before": 2,
+      "nan_hours_after": 0,
+      "imputed_values_count": 2,
+      "longest_unfilled_gap_hours": 0,
+      "zero_hours_count": 14,
+      "suspicious_zero_run_hours": 14,
+      "valid_for_dr_hours": 17530,
+      "first_timestamp": "2016-01-01 00:00:00",
+      "last_timestamp": "2017-12-31 23:00:00",
+      "clean_mean_kwh": 64.6047,
+      "clean_min_kwh": 0.0,
+      "clean_max_kwh": 118.37
+    },
+    "Fox_food_Francesco": {
+      "site_id": "Fox",
+      "primaryspaceusage": "Food sales and service",
+      "sub_primaryspaceusage": "Restaurant",
+      "sqm": 2310.2,
+      "timezone": "US/Mountain",
+      "total_hours": 17544,
+      "nan_hours_before": 3,
+      "nan_hours_after": 0,
+      "imputed_values_count": 3,
+      "longest_unfilled_gap_hours": 0,
+      "zero_hours_count": 2,
+      "suspicious_zero_run_hours": 0,
+      "valid_for_dr_hours": 17544,
+      "first_timestamp": "2016-01-01 00:00:00",
+      "last_timestamp": "2017-12-31 23:00:00",
+      "clean_mean_kwh": 60.7091,
+      "clean_min_kwh": 0.0,
+      "clean_max_kwh": 134.19
+    }
+  }
+}
